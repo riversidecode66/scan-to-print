@@ -1,6 +1,7 @@
 import Foundation
 import Observation
 import RealityKit
+import SwiftUI // ObjectCaptureSession only exists when RealityKit and SwiftUI are both imported
 
 /// Runs one scan: guided photo capture, then building the 3D model on the phone.
 @MainActor
